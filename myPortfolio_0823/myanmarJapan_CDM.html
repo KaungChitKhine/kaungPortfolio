@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ミャンマーの大学CDMを支える会 ロゴデザイン分析</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Hiragino Sans', 'Yu Gothic', 'Meiryo', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            background: white;
+            padding: 40px 20px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        .logo-display{
+            position: relative;
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto;
+            bottom: 20px;
+        }
+       .logo-text {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-weight: bold;
+            font-size: 14px;
+            color: black;
+            white-space: nowrap;
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: translateX(-50%) rotate(0deg); }
+            to { transform: translateX(-50%) rotate(360deg); }
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+
+        .analysis-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .analysis-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .analysis-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .card-title {
+            color: #e74c3c;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #e74c3c;
+            padding-bottom: 10px;
+        }
+
+        .color-palette {
+            display: flex;
+            gap: 15px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        .color-item {
+            text-align: center;
+            flex: 1;
+            min-width: 120px;
+        }
+
+        .color-circle {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin: 0 auto 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+
+        .red { background: #FF0000; }
+        .white { background: #FFFFFF; border: 2px solid #ddd; }
+        .magenta { background: #FF00FF; }
+
+        .design-elements {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .element-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .element-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #e74c3c;
+        }
+
+        .conclusion {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .conclusion h2 {
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 15px 0;
+            justify-content: center;
+        }
+
+        .tag {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+        /*--------[ホームページ]へ戻るボタン*/
+        .back-home {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .home-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            font-size: 1.1em;
+            font-weight: bold;
+            border-radius: 30px;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .home-btn:hover {
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 768px) {
+            .analysis-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .color-palette {
+                justify-content: center;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <a href="https://savemyanmar-sakura.jp/"><img src="/assets/images/portfolio/p3.jpg" class="logo-display" alt="Logo Image"></a>
+            </div>
+            <h1>ロゴデザイン分析ポートフォリオ</h1>
+            <p class="subtitle">ミャンマーの大学CDMを支える会のロゴデザインにおける視覚的要素と意図の詳細分析</p>
+            <p class="urltitle">Web:<a href="https://savemyanmar-sakura.jp/">https://savemyanmar-sakura.jp/</a></p>
+        </header>
+
+        <div class="analysis-grid">
+            <div class="analysis-card">
+                <h2 class="card-title">🎨 色彩心理学分析</h2>
+                <div class="color-palette">
+                    <div class="color-item">
+                        <div class="color-circle red"></div>
+                        <h4>赤色 (#FF0000)</h4>
+                        <p>情熱・緊急性・団結力を表現。ミャンマーの危機的状況への注意喚起</p>
+                    </div>
+                    <div class="color-item">
+                        <div class="color-circle white"></div>
+                        <h4>白色 (#FFFFFF)</h4>
+                        <p>純粋性・希望・平和への願いを象徴。民主化への純粋な意志</p>
+                    </div>
+                    <div class="color-item">
+                        <div class="color-circle magenta"></div>
+                        <h4>マゼンタ (#FF00FF)</h4>
+                        <p>創造性・変革・日本の桜文化を表現。支援の架け橋</p>
+                    </div>
+                </div>
+                <p><strong>心理的効果：</strong> 強烈な赤色が緊急性と情熱を喚起し、白色が希望を、マゼンタの桜が日本からの温かい支援を視覚的に伝達しています。</p>
+            </div>
+
+            <div class="analysis-card">
+                <h2 class="card-title">🎯 デザイン目的・意図</h2>
+                <h4>主要目的：</h4>
+                <ul style="margin-left: 20px; margin-bottom: 15px;">
+                    <li>ミャンマーの市民的不服従運動（CDM）への国際的支援の促進</li>
+                    <li>日本とミャンマーの友好関係の視覚的表現</li>
+                    <li>民主化運動への連帯と希望のメッセージ発信</li>
+                    <li>大学関係者による知的抵抗への支援アピール</li>
+                </ul>
+                <h4>ターゲット：</h4>
+                <p>日本在住のミャンマー人、日本の支援者、国際的な人権活動家、学術関係者</p>
+                <h4>コミュニケーション戦略：</h4>
+                <p>文化的シンボルの融合により、政治的メッセージを親しみやすく伝達</p>
+            </div>
+
+            <div class="analysis-card">
+                <h2 class="card-title">🔍 シンボル分析</h2>
+                <h4>ミャンマー国土シルエット：</h4>
+                <p>地理的アイデンティティの直接的表現。国全体への支援を象徴</p>
+                
+                <h4>桜の花（5弁）：</h4>
+                <p>日本文化の代表的シンボル。春・再生・美しさ・希望を表現</p>
+                
+                <h4>円形構成：</h4>
+                <p>完全性・統一性・保護を象徴。支援の輪を視覚化</p>
+                
+                <h4>二言語表記：</h4>
+                <p>日本語と英語の併記により国際的アプローチを明示</p>
+            </div>
+
+            <div class="analysis-card">
+                <h2 class="card-title">📐 デザイン構成要素</h2>
+                <h4>レイアウト：</h4>
+                <p>中心集約型デザイン - 焦点の明確化と統一感の創出</p>
+                
+                <h4>階層構造：</h4>
+                <ol style="margin-left: 20px;">
+                    <li>赤色円形背景（最も目立つ基盤）</li>
+                    <li>ミャンマー国土形状（主要メッセージ）</li>
+                    <li>桜の花（支援の象徴）</li>
+                    <li>周囲テキスト（説明的要素）</li>
+                </ol>
+                
+                <h4>タイポグラフィ：</h4>
+                <p>ゴシック系フォント使用により可読性と力強さを確保</p>
+            </div>
+
+            <div class="analysis-card">
+                <h2 class="card-title">🌍 文化的意味・背景</h2>
+                <h4>CDM（Civil Disobedience Movement）:</h4>
+                <p>2021年軍事クーデター後のミャンマー市民による非暴力抵抗運動</p>
+                
+                <h4>日本・ミャンマー関係：</h4>
+                <p>歴史的友好関係と日本の人道支援の継続を視覚的に表現</p>
+                
+                <h4>桜外交：</h4>
+                <p>日本の「桜外交」の伝統に基づく平和的文化交流の象徴</p>
+                
+                <h4>学術連帯：</h4>
+                <p>大学という知的共同体における国境を越えた連帯の表現</p>
+            </div>
+
+            <div class="analysis-card">
+                <h2 class="card-title">💡 デザインの革新性</h2>
+                <h4>文化融合アプローチ：</h4>
+                <p>政治的メッセージを文化的美学で包み込む巧妙な戦略</p>
+                
+                <h4>視覚的インパクト：</h4>
+                <p>強烈な色彩対比により瞬時に注意を引きつける効果</p>
+                
+                <h4>多層的メッセージング：</h4>
+                <p>一つのロゴに複数の意味層を重ね合わせた情報密度の高さ</p>
+                
+                <h4>普遍性と特殊性の両立：</h4>
+                <p>特定の政治状況を普遍的な人権・友好のメッセージとして昇華</p>
+            </div>
+        </div>
+
+        <div class="design-elements">
+            <h2 class="card-title">🛠️ 技術的デザイン要素</h2>
+            <div class="element-grid">
+                <div class="element-item">
+                    <h4>🎨 色彩戦略</h4>
+                    <p>高コントラストによる視認性向上、感情的訴求力の最大化</p>
+                </div>
+                <div class="element-item">
+                    <h4>🔄 構図バランス</h4>
+                    <p>中心対称性による安定感と円形による調和の実現</p>
+                </div>
+                <div class="element-item">
+                    <h4>📱 スケーラビリティ</h4>
+                    <p>様々なサイズでの再現性を考慮したシンプルな形状構成</p>
+                </div>
+                <div class="element-item">
+                    <h4>🌐 多文化対応</h4>
+                    <p>言語と文化の壁を越える視覚的コミュニケーション</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="conclusion">
+            <h2>🎌 デザイン総合評価・結論</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;">
+                このロゴは、深刻な政治的状況を文化的美学で包み込み、支援への共感を効果的に呼び起こす優れたデザインです。
+                ミャンマーの国土と日本の桜を組み合わせることで、単なる政治的スローガンを超えた人間的つながりと希望のメッセージを創出しています。
+            </p>
+            
+            <div class="tags">
+                <span class="tag">#社会貢献デザイン</span>
+                <span class="tag">#文化外交</span>
+                <span class="tag">#人権支援</span>
+                <span class="tag">#国際連帯</span>
+                <span class="tag">#平和のシンボル</span>
+                <span class="tag">#ミャンマー支援</span>
+                <span class="tag">#CDM</span>
+                <span class="tag">#桜外交</span>
+            </div>
+            
+            <p><strong>デザインの成功要因：</strong> 視覚的インパクト、文化的親和性、メッセージの明確性、感情的訴求力の絶妙なバランス</p>
+            <div class="back-home">
+            <a href="/index.html" class="home-btn">🏠 ホームページへ戻る</a>
+        </div>
+        </div>
+        
+</div>
+    </div>
+
+    <script>
+        // インタラクティブ要素の追加
+        document.querySelectorAll('.analysis-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // 色彩要素にホバーエフェクトを追加
+        document.querySelectorAll('.color-circle').forEach(circle => {
+            circle.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.1)';
+                this.style.transition = 'transform 0.3s ease';
+            });
+            
+            circle.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>
